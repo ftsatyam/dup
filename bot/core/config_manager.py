@@ -57,8 +57,9 @@ class Config:
 
     @classmethod
     def load(cls):
-        cls.load_config()
         cls.load_env()
+        cls.load_config()
+        
 
     @classmethod
     def load_config(cls):
@@ -69,7 +70,7 @@ class Config:
 
         if settings:
             for attr in dir(settings):
-                if hasattr(cls, attr):
+            if hasattr(cls, attr):
                     value = getattr(settings, attr)
                     if not value:
                         continue
