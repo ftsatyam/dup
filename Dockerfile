@@ -1,6 +1,14 @@
-FROM thezake/thezake:main
+
+FROM python:3.12-slim
+
 WORKDIR /usr/src/app
+
 RUN chmod 777 /usr/src/app
-RUN uv venv --system-site-packages
+
+COPY requirements.txt .
+
+RUN pip install --no-cache-dir -r requirements.txt
+
 COPY . .
+
 CMD ["bash", "start.sh"]
