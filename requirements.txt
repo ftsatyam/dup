@@ -1,0 +1,16 @@
+aioshutil
+aiofiles
+cloudscraper
+fastapi
+gunicorn
+jinja2
+lxml
+motor
+pymongo
+wzgram 
+python-dotenv
+pytz
+telegraph
+tenacity
+uvicorn
+uvloop
