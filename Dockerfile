@@ -9,9 +9,11 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
 
 RUN pip install --no-cache-dir uv
 
+RUN uv venv --system-site-packages
+
 COPY requirements.txt .
 
-RUN pip install --no-cache-dir -r requirements.txt
+RUN uv pip install --python .venv/bin/python -r requirements.txt
 
 COPY . .
 
