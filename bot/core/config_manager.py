@@ -20,7 +20,7 @@ class Config:
     LEECH_SPLIT_SIZE = 2097152000
     OWNER_ID = 0
     PROTECTED_API = ""
-    PUBLIC_MODE = True 
+    PUBLIC_MODE = True
     SUDO_USERS = ""
     SET_COMMANDS = True
     TELEGRAM_API = 0
@@ -59,7 +59,6 @@ class Config:
     def load(cls):
         cls.load_env()
         cls.load_config()
-        
 
     @classmethod
     def load_config(cls):
@@ -70,7 +69,7 @@ class Config:
 
         if settings:
             for attr in dir(settings):
-            if hasattr(cls, attr):
+                if hasattr(cls, attr):
                     value = getattr(settings, attr)
                     if not value:
                         continue
@@ -144,6 +143,7 @@ class Config:
                 value = value.strip()
             if not value:
                 raise ValueError(f"{key} variable is missing!")
+
 
 class BinConfig:
     FFMPEG_NAME = "flash"
