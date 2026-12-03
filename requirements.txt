@@ -4,6 +4,7 @@ apscheduler
 cloudscraper
 fastapi
 gunicorn
+httpx
 jinja2
 lxml
 motor
