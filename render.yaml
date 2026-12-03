@@ -8,6 +8,8 @@ services:
     envVars:
       - key: BOT_TOKEN
         sync: false
+      - key: BASE_URL
+        sync: false
       - key: TELEGRAM_API
         sync: false
       - key: TELEGRAM_HASH
